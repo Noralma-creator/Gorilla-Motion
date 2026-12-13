@@ -1,1 +1,3 @@
 Instala Node.js. Extrae el ZIP. En la carpeta ejecuta npm install y npm start. Abre http://localhost:3000. Para publicar, sube los archivos a un repositorio y crea un Web Service Node en Render (build npm install, start npm start). Comparte la URL HTTPS. Entra en la misma sala. Revisa licencias de los modelos antes de publicar. No hay moderación ni autenticación. Cámara procesada localmente.
+
+Voz: ambos jugadores deben activar voz y permitir microfono. HTTPS o localhost. STUN publico; algunas redes requieren TURN (no incluido). No hay moderacion central.
